@@ -807,8 +807,8 @@ body { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
   padding-block: 0 32px;
   padding-inline-start: 30px;
 }
-/* The line and its stops. On a phone it runs down the side; from 900px it
-   runs across the top, one column per position. */
+/* The line and its stops. It runs down the side; from 1100px, where five
+   columns fit, it runs across the top, one column per position. */
 .cv-row::before {
   content: "";
   position: absolute;
@@ -837,8 +837,8 @@ body { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
 .cv-row__years { font-size: 16.5px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .cv-row__org { color: var(--ink-soft); }
 .cv-row__blurb { margin-top: 4px; font-size: 17px; color: var(--ink-soft); }
-@media (min-width: 900px) {
-  .cv-rows { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (min-width: 1100px) {
+  .cv-rows { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .cv-row { padding: 34px 24px 0 0; }
   [dir="rtl"] .cv-row { padding: 34px 0 0 24px; }
   .cv-row::before { top: 0; }

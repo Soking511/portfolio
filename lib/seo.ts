@@ -190,6 +190,7 @@ function person(lang: Lang) {
     knowsAbout: [
       "MEAN stack",
       "Angular",
+      "Next.js",
       "Node.js",
       "Express",
       "MongoDB",
@@ -200,7 +201,6 @@ function person(lang: Lang) {
       "Cloudflare",
       "Arabic and RTL web development",
     ],
-    worksFor: { "@type": "Organization", name: "The POST" },
     address: { "@type": "PostalAddress", addressLocality: "Cairo", addressCountry: "EG" },
     email: EMAIL,
     sameAs: [GITHUB_URL, LINKEDIN_URL],

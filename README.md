@@ -112,8 +112,7 @@ it.
 
 **Project links follow `status` in `lib/projects.ts`.** `live` links to the
 site and `source` to public code on GitHub; `private`, `maintenance`,
-`offline` and `unreleased` show a label instead. MenuVista is `unreleased`
-until menuvista.net serves a valid certificate. Check the live sites now and then — a project
+`offline` and `unreleased` show a label instead. Check the live sites now and then — a project
 that comes back from maintenance should link again.
 
 **Claims match the résumé.** Years, roles and "My part" for each project are

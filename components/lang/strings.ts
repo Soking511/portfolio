@@ -301,7 +301,7 @@ const en: Strings = {
       "Software engineer in Cairo. I design and build complete web products for businesses, from the database to the user interface.",
     facts: [
       ["Open to", "Projects and full-time roles"],
-      ["Now", "Full-stack developer at The POST"],
+      ["Latest role", "Full-stack developer at The POST"],
       ["Stack", "MEAN: MongoDB, Express, Angular, Node.js"],
       ["Based in", "Cairo, available for remote work"],
     ],
@@ -385,12 +385,12 @@ const en: Strings = {
         built:
           "One Arabic-first site that tracks currency, gold, fuel and food prices as they change, with loan, investment and savings calculators built on the same data.",
         contribution:
-          "I built the whole product: the price API and database, the live updates, the right-to-left Angular interface and the calculators.",
+          "I built the whole product: the price API and database, the live updates, the right-to-left Next.js interface and the calculators.",
         decision:
           "Prices are pushed to the page the moment they change, instead of the page asking the server every few seconds (WebSockets, not polling). A tab left open all morning stays correct without overloading the server. And because a wrong price is worse than none, the page says so when the connection drops instead of quietly showing an old number.",
         role: "Full-stack developer, whole project",
         year: "2025",
-        stack: ["Angular", "Node.js", "Express", "MongoDB", "Socket.IO"],
+        stack: ["Next.js", "Node.js", "Express", "MongoDB", "Socket.IO"],
       },
       {
         n: "05",
@@ -441,9 +441,9 @@ const en: Strings = {
       {
         n: "08",
         title: "Jafy",
-        kicker: "A furniture and lighting store",
+        kicker: "The website of a furniture and lighting company",
         blurb:
-          "An online store for premium furniture and lighting, designed to browse like a printed catalogue: large photography and a calm pace.",
+          "A company website for premium furniture, lighting and wall cladding, designed to browse like a printed catalogue: one page for each product line, large photography and a calm pace.",
         role: "Front-end developer",
         year: "2024",
         stack: ["Angular", "TypeScript"],
@@ -504,7 +504,7 @@ const en: Strings = {
     ],
     stack_label: "Tools I use",
     stack: [
-      ["Front end", "Angular, TypeScript, Tailwind"],
+      ["Front end", "Angular, Next.js, TypeScript, Tailwind"],
       ["Back end", "Node.js, Express, Django"],
       ["Data", "MongoDB, PostgreSQL, Redis"],
       ["Hosting", "Docker, Cloudflare, Linux servers"],
@@ -584,7 +584,7 @@ const en: Strings = {
   about: {
     title: "I like owning the whole problem",
     p1: "I’m Youseef Tareq, a software engineer in Cairo. I studied computer science at Cairo Higher Institute, trained on the MEAN stack at NTI, and freelanced for clients in several countries before joining The POST as a full-stack developer.",
-    p2: "Freelancing taught me the part of the job that isn’t code: scoping honestly, asking the awkward question early, and delivering on the date I gave. At The POST I build internal tools, dashboards and customer portals with a small remote team, shipping every week.",
+    p2: "Freelancing taught me the part of the job that isn’t code: scoping honestly, asking the awkward question early, and delivering on the date I gave. At The POST I built internal tools, dashboards and customer portals with a small remote team, shipping every week.",
     care_intro: "What I focus on in every project.",
     cares: [
       "Fast, dependable performance",
@@ -602,7 +602,7 @@ const en: Strings = {
     role_cta: "Talk about a role",
     rows: [
       {
-        years: "2025–now",
+        years: "2025–26",
         role: "Full-Stack Developer",
         org: "The POST",
         loc: "Remote",
@@ -611,16 +611,25 @@ const en: Strings = {
           "Internal tools, analytics dashboards and customer-facing portals, shipped in weekly increments with a small remote product team. Built UFeed, an HR evaluation platform.",
       },
       {
+        years: "2025",
+        role: "Front-End Developer",
+        org: "Damanhour University",
+        loc: "Remote, part-time",
+        tags: ["Angular", "REST API", "RTL"],
+        blurb:
+          "Worked on the official university and faculty websites, all built on one shared Angular structure and API. Improved speed and usability for older devices and slow connections, and added new features.",
+      },
+      {
         years: "2024–25",
         role: "Freelance Full-Stack Developer",
-        org: "Upwork, Fiverr and Khamsat",
+        org: "Self-employed",
         loc: "Remote",
         tags: ["MEAN", "Django", "C#", "Lua"],
         blurb:
           "Web and desktop applications for clients across several countries and industries. Where I learned to scope honestly, ask the awkward question early, and deliver on the agreed date.",
       },
       {
-        years: "2023",
+        years: "2024",
         role: "Full-Stack Web Development (MEAN)",
         org: "National Telecommunication Institute (NTI)",
         loc: "Cairo",
@@ -743,7 +752,7 @@ const en: Strings = {
           { name: "Node.js + Express", note: "The API, with prices kept in MongoDB" },
           { name: "Socket.IO", note: "Pushes every change to every open tab instead of polling" },
           {
-            name: "Angular app",
+            name: "Next.js app",
             note: "Arabic-first and RTL; announces a reconnect rather than show a stale price",
           },
         ],
@@ -797,7 +806,7 @@ const ar: Strings = {
       "مهندس برمجيات من القاهرة. أصمّم وأبني منتجات ويب متكاملة للشركات، من قاعدة البيانات حتى واجهة المستخدم.",
     facts: [
       ["متاح", "للمشاريع وللوظائف بدوام كامل"],
-      ["حاليًا", "مطوّر Full-Stack في The POST"],
+      ["آخر وظيفة", "مطوّر Full-Stack في The POST"],
       ["التقنيات", "تقنيات MEAN، أي MongoDB وExpress وAngular وNode.js"],
       ["المقر", "القاهرة، ومتاح للعمل عن بُعد"],
     ],
@@ -881,12 +890,12 @@ const ar: Strings = {
         built:
           "موقع عربي أولًا يتابع أسعار العملات والذهب والوقود والسلع الغذائية لحظة تغيّرها، ومعه حاسبات للقروض والاستثمار والادخار مبنية على البيانات نفسها.",
         contribution:
-          "بنيت المنتج كاملًا: الواجهة البرمجية للأسعار وقاعدة البيانات، والتحديث اللحظي، وواجهة Angular من اليمين لليسار، والحاسبات.",
+          "بنيت المنتج كاملًا: الواجهة البرمجية للأسعار وقاعدة البيانات، والتحديث اللحظي، وواجهة Next.js من اليمين لليسار، والحاسبات.",
         decision:
           "تصل الأسعار إلى الصفحة فور تغيّرها، بدل أن تسأل الصفحة الخادم كل بضع ثوانٍ (WebSockets بدل الاستعلام المتكرر). فتبقى الصفحة المفتوحة طوال الصباح صحيحة دون إرهاق الخادم. ولأن السعر الخاطئ أسوأ من غياب السعر، تُخبر الصفحة المستخدم عند انقطاع الاتصال بدل أن تعرض رقمًا قديمًا بصمت.",
         role: "مطوّر Full-Stack، المشروع كاملًا",
         year: "٢٠٢٥",
-        stack: ["Angular", "Node.js", "Express", "MongoDB", "Socket.IO"],
+        stack: ["Next.js", "Node.js", "Express", "MongoDB", "Socket.IO"],
       },
       {
         n: "٠٥",
@@ -937,9 +946,9 @@ const ar: Strings = {
       {
         n: "٠٨",
         title: "Jafy",
-        kicker: "متجر أثاث وإضاءة",
+        kicker: "موقع شركة أثاث وإضاءة",
         blurb:
-          "متجر إلكتروني للأثاث والإضاءة الراقية، مصمَّم ليُتصفَّح كأنه كتالوج مطبوع: صور كبيرة وإيقاع هادئ.",
+          "موقع شركة للأثاث والإضاءة وتكسيات الحوائط الراقية، مصمَّم ليُتصفَّح كأنه كتالوج مطبوع: صفحة لكل نوع من المنتجات، وصور كبيرة، وإيقاع هادئ.",
         role: "مطوّر واجهات أمامية",
         year: "٢٠٢٤",
         stack: ["Angular", "TypeScript"],
@@ -1000,7 +1009,7 @@ const ar: Strings = {
     ],
     stack_label: "الأدوات التي أستخدمها",
     stack: [
-      ["الواجهة", "Angular, TypeScript, Tailwind"],
+      ["الواجهة", "Angular, Next.js, TypeScript, Tailwind"],
       ["الخادم", "Node.js, Express, Django"],
       ["البيانات", "MongoDB, PostgreSQL, Redis"],
       ["الاستضافة", "Docker, Cloudflare, Linux"],
@@ -1080,7 +1089,7 @@ const ar: Strings = {
   about: {
     title: "أحب أن أتولى المشكلة كاملة",
     p1: "أنا يوسف طارق، مهندس برمجيات من القاهرة. درست علوم الحاسب في معهد القاهرة العالي، وتدرّبت على تقنيات MEAN في المعهد القومي للاتصالات (NTI)، ثم عملت مستقلًا لعملاء من دول مختلفة قبل أن أنضم إلى The POST مطوّرًا Full-Stack.",
-    p2: "علّمني العمل الحر الجزء الذي لا يتعلق بالكود: أن أقدّر نطاق العمل بصدق، وأطرح السؤال المحرج مبكرًا، وأسلّم في الموعد الذي التزمت به. وفي The POST أبني أدوات داخلية ولوحات تحليلات وبوابات للعملاء مع فريق صغير يعمل عن بُعد، ونُطلق تحديثات كل أسبوع.",
+    p2: "علّمني العمل الحر الجزء الذي لا يتعلق بالكود: أن أقدّر نطاق العمل بصدق، وأطرح السؤال المحرج مبكرًا، وأسلّم في الموعد الذي التزمت به. وفي The POST بنيت أدوات داخلية ولوحات تحليلات وبوابات للعملاء مع فريق صغير يعمل عن بُعد، وكنا نُطلق تحديثات كل أسبوع.",
     care_intro: "ما أركّز عليه في كل مشروع.",
     cares: [
       "أداء سريع وثابت",
@@ -1098,7 +1107,7 @@ const ar: Strings = {
     role_cta: "تحدّث معي عن وظيفة",
     rows: [
       {
-        years: "٢٠٢٥–الآن",
+        years: "٢٠٢٥–٢٦",
         role: "مطوّر Full-Stack",
         org: "The POST",
         loc: "عن بُعد",
@@ -1107,16 +1116,25 @@ const ar: Strings = {
           "أدوات داخلية ولوحات تحليلات وبوابات للعملاء، تُطلق على دفعات أسبوعية ضمن فريق منتج صغير يعمل عن بُعد. بنيت فيها UFeed، منصة لتقييم الموظفين.",
       },
       {
+        years: "٢٠٢٥",
+        role: "مطوّر واجهات أمامية",
+        org: "جامعة دمنهور",
+        loc: "عن بُعد، دوام جزئي",
+        tags: ["Angular", "REST API", "RTL"],
+        blurb:
+          "عملت على المواقع الرسمية للجامعة وكلياتها، وكلها على بنية Angular واحدة وواجهة برمجية واحدة. حسّنت السرعة وسهولة الاستخدام على الأجهزة القديمة والاتصالات البطيئة، وأضفت مزايا جديدة.",
+      },
+      {
         years: "٢٠٢٤–٢٥",
         role: "مطوّر Full-Stack مستقل",
-        org: "Upwork وFiverr وخمسات",
+        org: "عمل حر",
         loc: "عن بُعد",
         tags: ["MEAN", "Django", "C#", "Lua"],
         blurb:
           "تطبيقات ويب وسطح مكتب لعملاء من دول وقطاعات مختلفة. هنا تعلّمت أن أقدّر النطاق بصدق، وأطرح السؤال المحرج مبكرًا، وأسلّم في الموعد المتفق عليه.",
       },
       {
-        years: "٢٠٢٣",
+        years: "٢٠٢٤",
         role: "تدريب تطوير الويب الشامل (MEAN)",
         org: "المعهد القومي للاتصالات (NTI)",
         loc: "القاهرة",
@@ -1236,7 +1254,7 @@ const ar: Strings = {
           { name: "Node.js + Express", note: "الواجهة البرمجية، والأسعار محفوظة في MongoDB" },
           { name: "Socket.IO", note: "يدفع كل تغيير إلى كل صفحة مفتوحة بدل الاستعلام المتكرر" },
           {
-            name: "Angular app",
+            name: "Next.js app",
             note: "عربي أولًا ومن اليمين لليسار؛ يُعلن إعادة الاتصال بدل عرض سعر قديم",
           },
         ],

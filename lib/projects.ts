@@ -23,12 +23,10 @@ export type ProjectMeta = {
 // XTranslator has no screenshot (its first screen is a consent banner), so
 // its card shows how the system is put together instead.
 export const FEATURED: ProjectMeta[] = [
-  // Its public domain doesn't serve a valid certificate yet, so no link until
-  // it does; then set url and status "live".
   {
     slug: "menuvista",
-    url: null,
-    status: "unreleased",
+    url: "https://menuvista.net/",
+    status: "live",
     image: "menuvista",
     diagram: "menuvista",
   },
